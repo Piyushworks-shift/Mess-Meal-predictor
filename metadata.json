@@ -1,0 +1,6 @@
+{
+  "name": "Mess Meal Predictor",
+  "description": "Hostel mess meal attendance tracker, smart cooking predictor, and 7-day food waste report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

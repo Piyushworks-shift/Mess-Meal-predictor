@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-mess-bg: #f6f8f5;
+  --color-mess-surface: #ffffff;
+  --color-mess-sage: #edf4ee;
+  --color-mess-border: #d9e3da;
+  --color-mess-ink: #152119;
+  --color-mess-muted: #4b5d51;
+  --color-mess-green: #156b3d;
+  --color-mess-green-hover: #115832;
+  --color-mess-green-soft: #e3f2e8;
+  --color-mess-amber: #b45309;
+  --color-mess-amber-soft: #fef3e2;
+  --color-mess-red: #b42318;
+  --color-mess-red-soft: #fdedec;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-mess-bg);
+    color: var(--color-mess-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-mess-bg);
+    color: var(--color-mess-ink);
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-mess-green);
+    outline-offset: 2px;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
